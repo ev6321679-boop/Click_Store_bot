@@ -1,0 +1,16 @@
+{
+  "name": "click-store-whatsapp-stock-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot de grupo para comandos /ID de Click Store",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0",
+    "axios": "^1.7.9"
+  }
+}
